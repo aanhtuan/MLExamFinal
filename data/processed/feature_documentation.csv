@@ -1,0 +1,21 @@
+feature,type,description
+customer_state,categorical,"Bang của khách hàng, phản ánh yếu tố địa lý phía nhận hàng."
+seller_state,categorical,"Bang của người bán, phản ánh yếu tố địa lý phía gửi hàng."
+payment_type,categorical,Phương thức thanh toán chính của đơn hàng.
+payment_value,numeric,Tổng giá trị thanh toán của đơn hàng.
+payment_installments,numeric,Số kỳ trả góp lớn nhất trong đơn hàng.
+payment_methods_count,numeric,Số phương thức thanh toán được dùng trong đơn hàng.
+total_items,numeric,Tổng số item trong đơn hàng.
+total_price,numeric,Tổng giá sản phẩm trong đơn hàng.
+total_freight,numeric,Tổng phí vận chuyển.
+seller_count,numeric,Số lượng seller liên quan đến đơn hàng.
+product_count,numeric,Số lượng sản phẩm khác nhau trong đơn hàng.
+product_category_name_english,categorical,Danh mục sản phẩm chính.
+product_weight_g,numeric,Trọng lượng trung bình của sản phẩm trong đơn hàng.
+product_volume_cm3,numeric,Thể tích trung bình của sản phẩm trong đơn hàng.
+purchase_month,numeric,Tháng đặt hàng.
+purchase_dayofweek,numeric,Thứ trong tuần khi đặt hàng.
+purchase_hour,numeric,Giờ đặt hàng.
+approval_hours,numeric,Số giờ từ lúc đặt hàng đến lúc duyệt đơn.
+estimated_delivery_days,numeric,Số ngày giao hàng dự kiến từ lúc đặt hàng.
+days_to_shipping_limit,numeric,Số ngày từ lúc đặt hàng đến hạn giao cho đơn vị vận chuyển.

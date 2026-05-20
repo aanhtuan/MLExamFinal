@@ -1,0 +1,5 @@
+
+The project built a full ML pipeline for late delivery prediction.
+The final model was selected using F1-score, Recall and PR-AUC instead of Accuracy only.
+Threshold tuning was used because the target variable is imbalanced.
+The model can support early warning for risky orders and help improve logistics decisions.

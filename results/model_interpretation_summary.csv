@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1_score,pr_auc,recall_interpretation,precision_interpretation
+Gradient Boosting,0.9249631747682177,0.71875,0.0261363636363636,0.050438596491228,0.26413346847917,Có nguy cơ bỏ sót nhiều đơn giao trễ,Cảnh báo tương đối chính xác
+Random Forest,0.8113681656702192,0.2056286881525192,0.5147727272727273,0.2938696075251378,0.2462900975803248,Phát hiện được mức trung bình các đơn giao trễ,Cảnh báo có ích nhưng vẫn có báo động giả
+Decision Tree,0.727493284810675,0.1646431744151613,0.6318181818181818,0.2612168193563542,0.2160574470782139,Phát hiện được mức trung bình các đơn giao trễ,"Nhiều cảnh báo giả, cần cân nhắc khi triển khai"
+Logistic Regression Library,0.6630274672905294,0.1359787079603193,0.6386363636363637,0.2242170357071614,0.174057419559994,Phát hiện được mức trung bình các đơn giao trễ,"Nhiều cảnh báo giả, cần cân nhắc khi triển khai"
+Logistic Regression Scratch,0.6241226930075383,0.1208333333333333,0.6261363636363636,0.2025735294117647,0.1566337190708555,Phát hiện được mức trung bình các đơn giao trễ,"Nhiều cảnh báo giả, cần cân nhắc khi triển khai"

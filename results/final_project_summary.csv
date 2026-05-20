@@ -1,0 +1,7 @@
+item,value
+project,Olist late delivery prediction
+target,late_delivery
+best_model,Random Forest
+threshold,0.529513484818313
+main_metrics,"Precision, Recall, F1, ROC-AUC, PR-AUC, Balanced Accuracy"
+business_use,Detect risky orders early
